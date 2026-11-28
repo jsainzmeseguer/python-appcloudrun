@@ -19,6 +19,7 @@ jobs:
       uses: google-github-actions/auth@v2
       with:
         credentials_json: ${{ secrets.GCP_SA_KEY }}
+        project_id: ${{ vars.GCP_PROJECT_ID }}
     - uses: "google-github-actions/setup-gcloud@v2"
 
     - name: Configure Docker
